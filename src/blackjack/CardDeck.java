@@ -43,8 +43,4 @@ public class CardDeck {
                 }
         }
     }
-
-    public Card[] getCards() {
-        return cards;
-    }
 }

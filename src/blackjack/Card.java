@@ -22,8 +22,4 @@ public class Card {
         return denomination;
     }
 
-    @Override
-    public String toString() {
-        return pattern + " " + denomination;
-    }
 }
