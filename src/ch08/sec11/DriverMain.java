@@ -1,0 +1,13 @@
+package ch08.sec11;
+
+public class DriverMain {
+    public static void main(String[] args) {
+        Driver driver = new Driver();
+
+        Taxi taxi = new Taxi();
+        Bus bus = new Bus();
+
+        driver.drive(taxi);
+        driver.drive(bus);
+    }
+}
