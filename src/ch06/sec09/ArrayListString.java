@@ -3,6 +3,19 @@ package ch06.sec09;
 public class ArrayListString {
     String[] arr;
 
+    @Override
+    public String toString() {
+        String temp = "";
+        for(int i = 0 ; i<arr.length ; i++) {
+            if(i == arr.length-1) {
+                temp += arr[i];
+            } else {
+            temp += arr[i] + ",";
+            }
+        }
+        return "["+temp+"]";
+    }
+
     // 기본생성자
     public ArrayListString() {
         arr = new String[0];
